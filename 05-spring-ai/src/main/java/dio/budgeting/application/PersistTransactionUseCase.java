@@ -1,5 +1,13 @@
 package dio.budgeting.application;
 
+if (input.amount() == null || input.amount() <= 0) {
+        throw new IllegalArgumentException("O valor da transação deve ser maior que zero.");
+        }
+        if (input.description() == null || input.description().isBlank()) {
+        throw new IllegalArgumentException("A descrição da transação não pode estar vazia.");
+        }
+
+
 import dio.budgeting.application.input.PersistTransactionInput;
 import dio.budgeting.application.output.TransactionOutput;
 import dio.budgeting.domain.Transaction;
